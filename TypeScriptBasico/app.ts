@@ -204,8 +204,8 @@ class CompanyAccount extends Account{
     }
 }*/
 
-import { CompanyAccount } from "./CLASS/CompanyAccount";
-import { PeopleAccount } from "./CLASS/PeopleAccount";
+import { CompanyAccount } from "../CLASS/CompanyAccount";
+import { PeopleAccount } from "../CLASS/PeopleAccount";
 
 const peopleAccount: PeopleAccount = new PeopleAccount(1, "Otávio", 20);
 //console.log(peopleAccount);
