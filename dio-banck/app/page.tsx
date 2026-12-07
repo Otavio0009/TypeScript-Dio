@@ -1,7 +1,7 @@
-import Image from "next/image";
+import Pagina from "./Components/page.components";
 
 export default function Home() {
-  return (
-    <div></div>
+  return(
+    <Pagina/>
   );
 }
