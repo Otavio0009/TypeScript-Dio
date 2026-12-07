@@ -32,7 +32,7 @@ body {
   }
 
   .texto-header {
-    @apply text-center text-4xl font-bold tracking-tight text-pink-700 sm:text-5xl;
+    @apply text-center text-4xl font-bold tracking-tight text-pink-400 sm:text-5xl;
   }
 
   .titulo {
