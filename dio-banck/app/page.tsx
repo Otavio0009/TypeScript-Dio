@@ -1,4 +1,5 @@
-import Pagina from "./Components/page.components";
+import Pagina from "./Pages/page.components";
+
 
 export default function Home() {
   return(

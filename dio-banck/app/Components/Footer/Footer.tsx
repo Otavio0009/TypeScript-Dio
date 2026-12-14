@@ -2,7 +2,7 @@ export default function Footer() {
     return (
         <footer className="Footer">
             <p className="text-center sm:text-left">
-                © 2026 — Primeiros passos com TypeScript e React
+                © 2026 — Primeiros passos com TypeScript e React!
             </p>
 
             <nav className="flex items-center gap-4">

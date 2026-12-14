@@ -1,6 +1,6 @@
-import Body from "./Body/Body";
-import Footer from "./Footer/Footer";
-import Header from "./Header/Header";
+import Footer from "../Components/Footer/Footer";
+import Header from "../Components/Header/Title";
+import Login from "./Login";
 
 export default function Pagina() {
     return (
@@ -8,7 +8,7 @@ export default function Pagina() {
             <Header />
 
             <main className="flex flex-1 items-center justify-center px-4 py-8">
-                <Body />
+                <Login/>
             </main>
 
             <Footer />
